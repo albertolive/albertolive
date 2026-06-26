@@ -6,7 +6,7 @@ To deploy: create repo `albertolive/albertolive` (public), push this README.md.
 
 ### Hi, I'm Albert 👋
 
-Senior full-stack & AI product engineer · Building TWIN @ IOTA Foundation · Founder @ esdeveniments.cat · ex-Consensys, ex-letgo based in **Cardedeu, Catalonia** 🇪🇸 — open to **EU-remote** roles.
+Senior full-stack & AI product engineer · Building TWIN @ IOTA Foundation · Founder @ esdeveniments.cat · ex-Consensys, ex-letgo based in **Cardedeu, Catalonia** 🇪🇸 — open to **EU / US -remote** roles.
 
 I bridge **technical architecture**, **ecosystem strategy**, and **AI/ML in production**. 10+ years shipping at scale, 5+ years building products end-to-end as founder.
 
